@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'Fixedsys Excelsior 3.01';
+    src: url('FixedsysExcelsiorIIIb.eot');
+    src: url('FixedsysExcelsiorIIIb.eot?#iefix') format('embedded-opentype'),
+        url('FixedsysExcelsiorIIIb.woff2') format('woff2'),
+        url('FixedsysExcelsiorIIIb.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
